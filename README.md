@@ -304,13 +304,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 **Project Name**: AURA (Advanced Unsupervised Recognition and Analytics) - Nepal  
 **Technology Partner**: Hugging Face (AI/ML Models)
 
-## 📞 Support & Contact
-
-For issues, feature requests, or questions:
-
-- Open an issue on GitHub
-- Contact: [your-email@example.com]
-- Documentation: [docs link]
 
 ## 🗺️ Roadmap
 
